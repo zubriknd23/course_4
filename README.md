@@ -40,4 +40,4 @@ pip install -r requirements.txt
 streamlit run app.py
 ```
 
-В интерфейсе выберите веса `runs/detect/ib_detector_hybrid/weights/best.pt` и загрузите изображение для анализа.
+В интерфейсе выберите веса `runs/detect/ib_detector_hybrid/weights/best.pt` и загрузите изображение для анализа. Готовые тестовые фотографии для проверки всех классовнаходятся в папке `test_images/`.
